@@ -19,3 +19,8 @@ const rollnumber = 28
   console.log(umar)
   console.log(school)
   console.log(rollnumber)
+
+
+  let name = "Aftab"
+
+console.log(name);
